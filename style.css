@@ -1,6 +1,6 @@
-/* =================================
-   PART 1: GENERAL SETTINGS
-================================= */
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
 
 * {
     margin: 0;
@@ -25,9 +25,9 @@ a {
 }
 
 
-/* =================================
-   PART 2: COLOUR PALETTE
-================================= */
+/* =========================================
+   2. COLOUR PALETTE
+========================================= */
 
 :root {
     --yellow: #F8EDC8;
@@ -41,9 +41,9 @@ a {
 }
 
 
-/* =================================
-   PART 3: GENERAL TEXT
-================================= */
+/* =========================================
+   3. GENERAL TEXT STYLING
+========================================= */
 
 h1, h2, h3 {
     font-family: 'Playfair Display', serif;
@@ -55,12 +55,103 @@ p {
 }
 
 
-/* =================================
-   PART 4: PAGE CONTAINER
-================================= */
+/* =========================================
+   4. PAGE CONTAINER
+========================================= */
 
 .container {
     width: 90%;
     max-width: 1150px;
     margin: auto;
+}
+
+
+/* =========================================
+   5. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    padding: 22px 0;
+    background-color: var(--background);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid #eee9df;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Logo */
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.logo span {
+    color: #D99BAE;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--grey);
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #D99BAE;
+}
+
+
+/* =========================================
+   6. EMPTY SECTION SETTINGS
+========================================= */
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =========================================
+   7. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .nav-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
 }
