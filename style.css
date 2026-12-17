@@ -1,6 +1,7 @@
-/* =========================================
-   1. GENERAL SETTINGS
-========================================= */
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
 
 * {
     margin: 0;
@@ -8,150 +9,153 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Arial', sans-serif;
     background-color: #FFFCF5;
     color: #353535;
     line-height: 1.6;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
+/* =========================
+   NAVIGATION BAR
+========================= */
 
-
-/* =========================================
-   2. COLOUR PALETTE
-========================================= */
-
-:root {
-    --yellow: #F8EDC8;
-    --blue: #DCECF5;
-    --pink: #F4DFE5;
-    --green: #E0EBDD;
-
-    --background: #FFFCF5;
-    --dark: #353535;
-    --grey: #777777;
-}
-
-
-/* =========================================
-   3. GENERAL TEXT STYLING
-========================================= */
-
-h1, h2, h3 {
-    font-family: 'Playfair Display', serif;
-    line-height: 1.2;
-}
-
-p {
-    color: var(--grey);
-}
-
-
-/* =========================================
-   4. PAGE CONTAINER
-========================================= */
-
-.container {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
-}
-
-
-/* =========================================
-   5. NAVIGATION BAR
-========================================= */
-
-.navbar {
+header {
     width: 100%;
-    padding: 22px 0;
-    background-color: var(--background);
-
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-
-    border-bottom: 1px solid #eee9df;
+    padding: 25px 8%;
 }
 
-.nav-content {
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-
-/* Logo */
-
 .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    font-weight: 700;
-    color: var(--dark);
+    font-size: 25px;
+    font-weight: bold;
+    color: #353535;
+    text-decoration: none;
 }
-
-.logo span {
-    color: #D99BAE;
-}
-
-
-/* Navigation Links */
 
 .nav-links {
     display: flex;
-    align-items: center;
-    gap: 30px;
+    gap: 25px;
 }
 
 .nav-links a {
+    text-decoration: none;
+    color: #555555;
     font-size: 14px;
-    font-weight: 500;
-    color: var(--grey);
-
-    transition: color 0.3s ease;
+    transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: #D99BAE;
+    color: #D18BA3;
 }
 
+/* =========================
+   HOME PAGE
+========================= */
 
-/* =========================================
-   6. EMPTY SECTION SETTINGS
-========================================= */
-
-section {
-    scroll-margin-top: 90px;
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
 }
 
+.intro {
+    background-color: #F4DFE5;
+    color: #795466;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
 
-/* =========================================
-   7. MOBILE RESPONSIVE DESIGN
-========================================= */
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #D18BA3;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: normal;
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 550px;
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.button {
+    display: inline-block;
+    background-color: #DCECF5;
+    color: #353535;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #F4DFE5;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #999999;
+    font-size: 13px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
 
 @media (max-width: 768px) {
 
-    .nav-content {
+    header {
+        padding: 20px;
+    }
+
+    nav {
         flex-direction: column;
-        gap: 15px;
+        gap: 20px;
     }
 
     .nav-links {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 12px 18px;
+        gap: 15px;
     }
 
-    .nav-links a {
-        font-size: 12px;
+    .hero h1 {
+        font-size: 45px;
     }
 
+    .hero h2 {
+        font-size: 19px;
+    }
 }
