@@ -1,22 +1,67 @@
-* { box-sizing: border-box; }
+
+/* =================================
+   PART 1: GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-  margin: 0;
-  color: #1f2937;
-  background: #f5f7fa;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #FFFCF5;
+    color: #353535;
+    line-height: 1.6;
 }
-header, main, footer {
-  width: min(960px, 92%);
-  margin: auto;
+
+a {
+    text-decoration: none;
+    color: inherit;
 }
-header { padding: 48px 0 24px; }
-nav { display: flex; flex-wrap: wrap; gap: 16px; }
-section {
-  margin: 20px 0;
-  padding: 24px;
-  background: white;
-  border-radius: 12px;
+
+
+/* =================================
+   PART 2: COLOUR PALETTE
+================================= */
+
+:root {
+    --yellow: #F8EDC8;
+    --blue: #DCECF5;
+    --pink: #F4DFE5;
+    --green: #E0EBDD;
+
+    --background: #FFFCF5;
+    --dark: #353535;
+    --grey: #777777;
 }
-img { max-width: 100%; height: auto; }
-a { color: #8a1538; 
+
+
+/* =================================
+   PART 3: GENERAL TEXT
+================================= */
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+}
+
+p {
+    color: var(--grey);
+}
+
+
+/* =================================
+   PART 4: PAGE CONTAINER
+================================= */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
