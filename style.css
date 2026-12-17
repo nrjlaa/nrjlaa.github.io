@@ -82,6 +82,9 @@ body {
         flex-direction: column;
         gap: 15px;
     }
+     .nav-links {
+        justify-content: center;
+    }
 }
 
     /* Professional Profile Section */
@@ -124,10 +127,6 @@ body {
     font-size: 15px;
 }
 
-    .nav-links {
-        justify-content: center;
-    }
-}
 html {
     scroll-behavior: smooth;
 }
