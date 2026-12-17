@@ -1,161 +1,37 @@
-
-/* =========================
-   GENERAL SETTINGS
-========================= */
-
-* {
+/* General website styling */
+body {
+    background-color: #FFFDF9;
+    font-family: Arial, sans-serif;
+    color: #444444;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
+/* Main heading */
+h1 {
+    color: #8E7AB5;
+    font-size: 42px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Secondary heading */
+h2 {
+    color: #B784B7;
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Content spacing */
 body {
-    font-family: 'Arial', sans-serif;
-    background-color: #FFFCF5;
-    color: #353535;
-    line-height: 1.6;
-}
-
-/* =========================
-   NAVIGATION BAR
-========================= */
-
-header {
-    width: 100%;
-    padding: 25px 8%;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: #353535;
-    text-decoration: none;
-}
-
-.nav-links {
-    display: flex;
-    gap: 25px;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #555555;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.nav-links a:hover {
-    color: #D18BA3;
-}
-
-/* =========================
-   HOME PAGE
-========================= */
-
-.hero {
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.intro {
-    background-color: #F4DFE5;
-    color: #795466;
-    padding: 10px 20px;
-    border-radius: 30px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-size: 65px;
-    margin-bottom: 10px;
-}
-
-.hero h1 span {
-    color: #D18BA3;
-}
-
-.hero h2 {
-    font-size: 23px;
-    font-weight: normal;
-    color: #777777;
-    margin-bottom: 20px;
-}
-
-.description {
-    max-width: 550px;
-    color: #777777;
-    margin-bottom: 30px;
-}
-
-/* =========================
-   BUTTON
-========================= */
-
-.button {
-    display: inline-block;
-    background-color: #DCECF5;
-    color: #353535;
-    padding: 13px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.button:hover {
-    background-color: #F4DFE5;
-    transform: translateY(-3px);
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    text-align: center;
     padding: 20px;
-    color: #999999;
-    font-size: 13px;
-}
-
-/* =========================
-   MOBILE RESPONSIVE
-========================= */
-
-@media (max-width: 768px) {
-
-    header {
-        padding: 20px;
-    }
-
-    nav {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .nav-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .hero h1 {
-        font-size: 45px;
-    }
-
-    .hero h2 {
-        font-size: 19px;
-    }
 }
