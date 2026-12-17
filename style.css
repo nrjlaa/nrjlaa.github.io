@@ -83,6 +83,45 @@ body {
         gap: 15px;
     }
 
+    /* Professional Profile Section */
+.profile-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: #FCE4EC;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Profile Subheadings */
+.profile-card h3 {
+    color: #8E7AB5;
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+/* Academic Interests */
+.interests-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.interests-list li {
+    background-color: #E8DFF5;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+}
     .nav-links {
         justify-content: center;
     }
