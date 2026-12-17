@@ -130,3 +130,58 @@ body {
 html {
     scroll-behavior: smooth;
 }
+/* Learning Journey Section */
+.journey-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Introduction */
+.journey-intro {
+    max-width: 750px;
+    margin: 20px auto 50px;
+}
+
+/* Timeline Container */
+.timeline {
+    max-width: 800px;
+    margin: 40px auto;
+    padding-left: 30px;
+    border-left: 4px solid #B784B7;
+}
+
+/* Timeline Cards */
+.timeline-item {
+    background-color: #E8DFF5;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Timeline Dots */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background-color: #B784B7;
+    border-radius: 50%;
+    left: -40px;
+    top: 30px;
+}
+
+/* Timeline Headings */
+.timeline-item h3 {
+    color: #6D5D8E;
+    margin-top: 0;
+}
+
+/* Timeline Paragraphs */
+.timeline-item p {
+    text-align: left;
+    font-size: 16px;
+    margin: 10px 0;
+}
