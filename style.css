@@ -185,3 +185,68 @@ html {
     font-size: 16px;
     margin: 10px 0;
 }
+
+/* Selected Work Section */
+.work-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.work-intro {
+    max-width: 750px;
+    margin: 20px auto 50px;
+}
+
+/* Artifact Cards Layout */
+.work-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Individual Artifact Card */
+.work-card {
+    background-color: #FCE4EC;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+/* Artifact Titles */
+.work-card h3 {
+    color: #8E7AB5;
+    font-size: 22px;
+}
+
+/* Artifact Descriptions */
+.work-card p {
+    text-align: left;
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+/* Explore Artifact Button */
+.work-button {
+    display: inline-block;
+    background-color: #B784B7;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.work-button:hover {
+    background-color: #8E7AB5;
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 900px) {
+    .work-container {
+        grid-template-columns: 1fr;
+    }
+}
