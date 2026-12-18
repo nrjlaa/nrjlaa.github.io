@@ -250,3 +250,9 @@ html {
         grid-template-columns: 1fr;
     }
 }
+/* Coming Soon Artifact */
+.coming-soon {
+    background-color: #C9B8D9;
+    cursor: default;
+    opacity: 0.8;
+}
