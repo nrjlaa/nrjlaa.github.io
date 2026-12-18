@@ -256,3 +256,43 @@ html {
     cursor: default;
     opacity: 0.8;
 }
+/* Education Background */
+.education-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Education Cards */
+.education-card {
+    background-color: #FFFDF9;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 15px;
+    border-left: 5px solid #B784B7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Institution Names */
+.education-card h4 {
+    color: #8E7AB5;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* Education Years */
+.education-year {
+    display: inline-block;
+    background-color: #E8DFF5;
+    color: #6D5D8E;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Education Descriptions */
+.education-card p {
+    font-size: 16px;
+    margin: 10px auto;
+}
